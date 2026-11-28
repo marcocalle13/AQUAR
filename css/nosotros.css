@@ -1,0 +1,126 @@
+/**************************/
+/* HERO SECTION */
+/**************************/
+
+.section-hero-us {
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  background-color: #dcf6f3;
+
+  background-image:
+    linear-gradient(rgba(34, 34, 34, 0.6), rgba(34, 34, 34, 0.6)),
+    url(../img/Portada.jpeg);
+  background-size: cover;
+}
+
+/*==========================================
+TEAM
+==========================================*/
+
+.section-team {
+  padding: 10rem 0;
+  background: #f8fafc;
+}
+
+.team-description {
+  max-width: 110rem;
+  font-size: 1.8rem;
+  color: #555;
+  margin-bottom: 6rem;
+}
+
+.team-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 4rem;
+}
+
+.doctor-card {
+  background: #fff;
+  border-radius: 2rem;
+  overflow: hidden;
+  box-shadow: 0 1.5rem 4rem rgba(0, 0, 0, 0.08);
+  transition: all 0.3s;
+}
+
+.doctor-card:hover {
+  transform: translateY(-1rem);
+  box-shadow: 0 2.5rem 5rem rgba(0, 0, 0, 0.12);
+}
+
+.doctor-img {
+  width: 100%;
+  height: 34rem;
+  object-fit: cover;
+  display: block;
+}
+
+.doctor-content {
+  padding: 3rem;
+}
+
+.doctor-name {
+  font-size: 2.4rem;
+  color: #16325b;
+  margin-bottom: 0.8rem;
+}
+
+.doctor-specialty {
+  display: inline-block;
+  color: #d4af37;
+  font-size: 1.6rem;
+  font-weight: 600;
+  margin-bottom: 2rem;
+}
+
+.doctor-list {
+  list-style: none;
+}
+
+.cart-description {
+  font-size: 1.3rem;
+  color: #555;
+  margin-bottom: 1rem;
+  line-height: 1.7;
+
+  position: relative;
+}
+
+.doctor-list li::before {
+  content: "✓";
+  color: #d4af37;
+  font-weight: bold;
+  position: absolute;
+  left: 0;
+}
+
+/* ============================
+===========queries
+============================ */
+
+@media (max-width: 34em) {
+  .us {
+    margin-top: 5rem;
+    height: auto;
+  }
+
+  .section-values {
+    padding: 6rem 0;
+  }
+
+  .value-box {
+    grid-template-columns: 1fr;
+    gap: 4rem;
+    margin-top: 4rem;
+  }
+
+  .section-team {
+    padding: 6rem 0;
+  }
+
+  .team-grid {
+    grid-template-columns: 1fr;
+    gap: 4rem;
+  }
+}
